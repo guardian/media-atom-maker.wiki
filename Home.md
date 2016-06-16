@@ -10,4 +10,6 @@ Using it you can:
 
 Build automation is done using [CirleCI](https://circleci.com/gh/guardian/media-atom-maker), and then deployment is handled by RiffRaff.
 
-Currently there is only a `CODE`
+Currently there is only a `CODE` stack, you can visit it here:
+
+http://media-ato-mediaato-12x6tngg51osh-1809533230.eu-west-1.elb.amazonaws.com/atoms
