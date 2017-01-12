@@ -9,3 +9,17 @@ Fires if any `5XX` responses have been seen within a 5 minute period.
 *Rationale*: It's a good idea to investigate every unexpected exception!
 
 If such alerts become a regular occurrence and are ignored the alarm should be updated to be less trigger happy.
+
+## MediaAtomMaker4XXAlarm
+
+Fires on repeated occurrence of `4XX` responses. This is defined as more than 15 in a ten minute period.
+
+*Rationale*: Repeated client error responses probably indicate a bug with a client.
+
+The alarm criteria was somewhat arbitrarily copied from The Grid and should be reviewed based on application usage over time.
+
+## MediaAtomMakerLatency
+
+Fires if requests start taking more than 1 second on average across a 5 minute period.
+
+*Rationale*: Unexpectedly slow requests need investigation!
