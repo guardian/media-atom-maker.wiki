@@ -23,3 +23,11 @@ The alarm criteria was somewhat arbitrarily copied from The Grid and should be r
 Fires if requests start taking more than 1 second on average across a 5 minute period.
 
 *Rationale*: Unexpectedly slow requests need investigation!
+
+## MediaAtomMAkerUnhealthy
+
+Fires if any of the instances behind the ELB are considered unhealthy.
+
+*Original problem*: The application went down without firing any of the existing alarms, because they were all request-based.
+
+*Rationale*: Quick raw indicator of degradation of service (not necessarily full failure)
