@@ -16,7 +16,7 @@
         {
             "start": 0,
             "end": 265716,
-            "key": "uploads/<atom_id>/<upload_id>/0"
+            "key": "uploads/<atom_id>/<upload_id>/0",
             "progress": 34.67
         },
         {
