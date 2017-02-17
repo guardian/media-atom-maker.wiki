@@ -104,7 +104,8 @@ Key: /uploads/atom_id/upload_id/parts/part_number
 
         launch youtube upload against part
 
-Key: /uploads/atom_id/upload_id/
+Key: /uploads/atom_id/upload_id/parts/full
+
 
 ### YouTube upload
 
