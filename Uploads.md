@@ -10,7 +10,7 @@
             "type": "youtube",
             "status": "waiting|upload|transcoding",
             "progress": 25.56,
-            "estimatedRemaining": "..."
+            "processingDetails": "as returned from YouTube API"
             "error": "..." // optional
         },
         {
