@@ -104,8 +104,10 @@ Key: /uploads/atom_id/upload_id/parts/part_number
 
         launch youtube upload against part
 
-Key: /uploads/atom_id/upload_id/parts/full
+Key: /uploads/atom_id/upload_id/ful
 
+    if s3bucket destination:
+        - launch transcoding
 
 ### YouTube upload
 
