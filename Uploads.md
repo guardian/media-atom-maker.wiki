@@ -23,12 +23,14 @@
         {
             "start": 0,
             "end": 265716,
-            "key": "uploads/<atom_id>/<upload_id>/parts/0"
+            "key": "uploads/<atom_id>/<upload_id>/parts/0",
+            "complete": true
         },
         {
             "start": 265716,
             "end": 24617583,
-            "key": "uploads/<atom_id>/<upload_id>/parts/1"
+            "key": "uploads/<atom_id>/<upload_id>/parts/1",
+            "complete": false
         }
     ],
     "credentials": {
