@@ -9,7 +9,14 @@
         {
             "type": "youtube",
             "status": "waiting|upload|transcoding",
-            "progress": 25.56
+            "progress": 25.56,
+            "error": "..." // optional
+        },
+        {
+            "type": "s3Bucket",
+            "status": "waiting|transcoding",
+            "progress": 56.54,
+            "error": "..." // optional
         }
     ],
     "parts": [
@@ -17,13 +24,13 @@
             "start": 0,
             "end": 265716,
             "key": "uploads/<atom_id>/<upload_id>/0",
-            "progress": 34.67
+            "progress": 2351
         },
         {
             "start": 265716,
             "end": 24617583,
             "key": "uploads/<atom_id>/<upload_id>/1",
-            "progress": 0.00
+            "progress": 2351
         }
     ],
     "credentials": {
