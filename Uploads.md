@@ -124,3 +124,7 @@ Key: /uploads/atom_id/upload_id/parts/part_number
     - Required because YouTube doesn't like concurrent uploads
 
 - General reads (like getting progress) use normal eventual consistency
+
+## Reference
+
+https://developers.google.com/youtube/v3/docs/videos#processingDetails
