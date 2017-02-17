@@ -23,14 +23,12 @@
         {
             "start": 0,
             "end": 265716,
-            "key": "uploads/<atom_id>/<upload_id>/parts/0",
-            "progress": 2351
+            "key": "uploads/<atom_id>/<upload_id>/parts/0"
         },
         {
             "start": 265716,
             "end": 24617583,
-            "key": "uploads/<atom_id>/<upload_id>/parts/1",
-            "progress": 2351
+            "key": "uploads/<atom_id>/<upload_id>/parts/1"
         }
     ],
     "credentials": {
@@ -116,3 +114,10 @@ Key: /uploads/atom_id/upload_id/parts/part_number
         add YouTube asset to atom
     else if key for next part number exists:
         launch youtube upload against next part
+
+## Progress Table
+
+- Use consistent reads at start and end of lambdas
+    - Required because YouTube doesn't like concurrent uploads
+
+- General reads (like getting progress) use normal eventual consistency
