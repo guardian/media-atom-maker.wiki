@@ -16,7 +16,7 @@ Fires if requests start taking more than 1 second on average across a 5 minute p
 
 *Rationale*: Unexpectedly slow requests need investigation!
 
-## MediaAtomMAkerUnhealthy
+## MediaAtomMakerUnhealthy
 
 Fires if any of the instances behind the ELB are considered unhealthy.
 
