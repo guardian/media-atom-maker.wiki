@@ -10,13 +10,14 @@
             "type": "youtube",
             "status": "waiting|upload|transcoding",
             "progress": 25.56,
-            "processingDetails": "as returned from YouTube API"
+            "details": "as returned from YouTube API"
             "error": "..." # optional
         },
         {
             "type": "s3Bucket",
             "status": "waiting|transcoding",
             "progress": 56.54,
+            "details": "free-form, do we need this?"
             "error": "..." # optional
         }
     ],
