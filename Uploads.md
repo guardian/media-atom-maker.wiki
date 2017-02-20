@@ -1,6 +1,6 @@
 ## API
 
-```json
+```yaml
 {
     "id": "<upload_id>",
     "region": "eu-west-1",
@@ -11,13 +11,13 @@
             "status": "waiting|upload|transcoding",
             "progress": 25.56,
             "processingDetails": "as returned from YouTube API"
-            "error": "..." // optional
+            "error": "..." # optional
         },
         {
             "type": "s3Bucket",
             "status": "waiting|transcoding",
             "progress": 56.54,
-            "error": "..." // optional
+            "error": "..." # optional
         }
     ],
     "parts": [
@@ -34,6 +34,8 @@
             "complete": false
         }
     ],
+    #credentials are only returned on initial POST or the refresh end-point
+    # i.e. they are not stored in the progress table 
     "credentials": {
         "temporaryAccessId": "...",
         "temporarySecretKey": "...",
