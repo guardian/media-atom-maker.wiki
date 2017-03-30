@@ -1,0 +1,5 @@
+# Delete Atom Bookmarklet
+
+To delete an Atom...
+
+[Drag this to bookmarks](javascript:(function()%7B(function()%7Bfunction%20t()%7Breturn%20window.location.pathname.match(i)%7Dfunction%20o()%7Breturn%20i.exec(window.location.pathname)%5B1%5D%7Dfunction%20e(t)%7Bconst%20o%3Dnew%20Request(%22%2Fapi2%2Fatom%2F%22%2Bt%2C%7Bmethod%3A%22DELETE%22%2Ccredentials%3A%22same-origin%22%7D)%3Breturn%20fetch(o)%7Dfunction%20n(t)%7Bconst%20o%3D%5B%22You%20are%20about%20to%20DELETE%20this%20Video%20Atom%22%2C%22Any%20usage%20of%20it%20WILL%20BREAK%22%2C%22Enter%20DELETE%20followed%20by%20the%20Atom%20ID%20to%20confirm.%22%2C%22For%20example%3A%20DELETE%20a-b-c%22%5D.join(%22%5Cn%5Cn%22)%3Breturn%20prompt(o)%3D%3D%3D%22DELETE%20%22%2Bt%7Dconst%20i%3D%2F%5C%2Fvideos%5C%2F(%5B%5Cw-%5D*)%24%2Fg%3Bif(t())%7Bconst%20a%3Do()%3Bn(a)%3Fe(a).then(function(t)%7B200%3D%3D%3Dt.status%26%26(alert(%22Video%20Atom%20successfully%20deleted.%22)%2Cwindow.location%3D%22%2F%22)%7D).catch(function(t)%7Bconsole.log(t)%7D)%3Aalert(%22Confirmation%20failed.%20Atom%20NOT%20deleted.%22)%7Delse%20alert(%22Not%20a%20Video%20Atom%20page.%22)%7D)()%3B%7D)())
